@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Ajadbharti/DSA/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ajadbharti/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Ajadbharti/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/Ajadbharti/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Ajadbharti/DSA/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Ajadbharti/DSA/tree/master/0334-increasing-triplet-subsequence) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Ajadbharti/DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Ajadbharti/DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Ajadbharti/DSA/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ajadbharti/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Greedy
 |  |
@@ -166,4 +169,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ajadbharti/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
