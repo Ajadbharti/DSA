@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ajadbharti/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Ajadbharti/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Ajadbharti/DSA/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/Ajadbharti/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Ajadbharti/DSA/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Ajadbharti/DSA/tree/master/0334-increasing-triplet-subsequence) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Ajadbharti/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Ajadbharti/DSA/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Ajadbharti/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/Ajadbharti/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Ajadbharti/DSA/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ajadbharti/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Ajadbharti/DSA/tree/master/0443-string-compression) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Ajadbharti/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Ajadbharti/DSA/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/Ajadbharti/DSA/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/Ajadbharti/DSA/tree/master/0189-rotate-array) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ajadbharti/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Matrix
 |  |
