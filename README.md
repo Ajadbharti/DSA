@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ajadbharti/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Ajadbharti/DSA/tree/master/0875-koko-eating-bananas) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Ajadbharti/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/Ajadbharti/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ajadbharti/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Binary Search
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Ajadbharti/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Ajadbharti/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Ajadbharti/DSA/tree/master/0443-string-compression) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/Ajadbharti/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Ajadbharti/DSA/tree/master/1768-merge-strings-alternately) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ajadbharti/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ajadbharti/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Ajadbharti/DSA/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/Ajadbharti/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ajadbharti/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Greedy
 |  |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ajadbharti/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ajadbharti/DSA/tree/master/0169-majority-element) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/Ajadbharti/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Counting
 |  |
 | ------- |
