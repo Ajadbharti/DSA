@@ -6,18 +6,16 @@ class Solution {
 
         for(int i=0;i<k;i++){
             sum+=nums[i];
-
         }
-        max = Math.max(max,sum);
-
-        // sum = max;
+        max=Math.max(sum,max);
 
         for(int i=k;i<n;i++){
             sum-=nums[i-k];
             sum+=nums[i];
-            max = Math.max(max,sum);
+            max=Math.max(sum,max);
         }
 
         return (double)max/k;
+        
     }
 }
