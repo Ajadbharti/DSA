@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Ajadbharti/DSA/tree/master/0875-koko-eating-bananas) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Ajadbharti/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Ajadbharti/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ajadbharti/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ajadbharti/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Binary Search
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Ajadbharti/DSA/tree/master/0443-string-compression) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Ajadbharti/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Ajadbharti/DSA/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ajadbharti/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ajadbharti/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Ajadbharti/DSA/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ajadbharti/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Ajadbharti/DSA/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ajadbharti/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ajadbharti/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
